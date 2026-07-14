@@ -32,7 +32,9 @@ Este proyecto integra las siguientes herramientas:
 
 ---
 
+
 ### ⚙️ Cómo ejecutar el proyecto
 1. Clona el repositorio:
    ```bash
-git clone [https://github.com/perez-ana/PYTHON---Innovacion--grupo2.git](https://github.com/perez-ana/PYTHON---Innovacion--grupo2.git)
+   git clone [https://github.com/perez-ana/PYTHON---Innovacion--grupo2.git](https://github.com/perez-ana/PYTHON---Innovacion--grupo2.git)
+
